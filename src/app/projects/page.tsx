@@ -13,7 +13,7 @@ import { siteConfig } from "@/data/site";
 import { ogImage } from "@/lib/metadata";
 
 const description =
-  "Browse the full catalog of projects by Faiz Shaikh — full-stack, frontend, and backend work spanning React, Next.js, Go, TypeScript, and Node.js.";
+  "Projects Faiz Shaikh has built or contributed to, covering full-stack, frontend and backend work with React, Next.js, Go, TypeScript and Node.js.";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -46,7 +46,7 @@ const ProjectsPage = () => {
       <DetailPageContent>
         <DetailPageHeading>All Projects</DetailPageHeading>
         <DetailPageDescription className="mt-2 mb-8 text-sm">
-          Everything I&apos;ve built — {total} projects and counting.
+          {`${total} projects I've built or contributed to.`}
         </DetailPageDescription>
 
         <Suspense fallback={<ProjectsListingSkeleton />}>

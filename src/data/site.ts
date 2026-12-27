@@ -2,11 +2,11 @@ import type { SiteConfig } from "@/data/types";
 
 export const siteConfig: SiteConfig = {
   name: "Faiz Shaikh",
-  jobTitle: "Full-Stack Developer",
-  title: "Faiz Shaikh - Full-Stack Developer",
+  jobTitle: "Full-Stack Software Engineer",
+  title: "Faiz Shaikh - Full-Stack Software Engineer",
   description:
-    "Full-Stack Developer with 2+ years of experience building performant, scalable web applications and APIs at early-stage startups using React, Go, TypeScript, and Python.",
-  bio: "2+ years of experience in building fast and scalable web applications. I work across React, Go, TypeScript, and Python.",
+    "Full-stack software engineer with around 3 years of experience building and owning product features end to end, across frontend, backend and cloud.",
+  bio: "Around 3 years of experience building and owning product features end to end, from design to production, across frontend, backend and cloud.",
   url: "https://www.faiz-shaikh.in",
   ogImagePath: "/faiz-shaikh.jpg",
   resumePath: "/Faiz_Shaikh_Resume.pdf",

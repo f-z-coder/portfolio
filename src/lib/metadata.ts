@@ -18,7 +18,7 @@ export const ogImage = {
 
 export const seoKeywords = [
   "Faiz Shaikh",
-  "Full-Stack Developer",
+  "Full-Stack Software Engineer",
   "Software Engineer",
   "Web Developer",
   "React",
@@ -26,6 +26,8 @@ export const seoKeywords = [
   "TypeScript",
   "Go",
   "Python",
+  "PostgreSQL",
+  "MCP",
   "Astro",
   "Last9",
   "Observability",

@@ -2,7 +2,7 @@
 
 # Faiz Shaikh — Portfolio
 
-Personal portfolio website showcasing my experience, projects, and skills as a Full-Stack Developer. Built with a focus on performance, accessibility, and a refined dark-first design.
+Personal portfolio website showcasing my experience, projects, and skills as a Full-Stack Software Engineer. Built with a focus on performance, accessibility, and a refined dark-first design.
 
 **[faiz-shaikh.in](https://www.faiz-shaikh.in)**
 
