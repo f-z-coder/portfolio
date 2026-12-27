@@ -9,7 +9,7 @@ import { skillCategories } from "@/data/skills";
 
 export const SkillsSection = () => (
   <SectionWrapper id="skills">
-    <SectionHeading title="Skills" subtitle="Technologies I work with daily" className="mb-10" />
+    <SectionHeading title="Skills" subtitle="Technologies I work with" className="mb-10" />
 
     <div className="grid gap-4 sm:grid-cols-2">
       {skillCategories.map(({ name, icon: Icon, skills }, index) => (
